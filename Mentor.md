@@ -10,4 +10,8 @@ Hierbij geef ik ook reviews die ik heb gegeven tijdens de les:
 
 # 19-10-26
 
-Vandaag heb ik geholpen met het opzetten van een nieuwe repo bij een nieuwe sprint
+Vandaag heb ik geholpen met het voorbereiden van een nieuwe [sprintplanning](https://github.com/fdnd-task/all-human-accessible-website/wiki/sprint-planning), en een introductie gekregen over [toegangkelijkheid](https://github.com/fdnd-task/all-human-accessible-website/wiki/wcag-audit). Tijdens de workshop over toegangkelijkheid onderzochten de eerste jaars welke apparaten, browsers en besturingssystemen mensen gebruiken, en waarom websites voor zoveel mogelijk mensen toegangkelijk moet zijn. Om deze testen uit te voeren hebben ze een nieuwe [deeltaak](https://github.com/fdnd-task/wcag-audit) geforkt.
+
+Ik heb over 2 tafels begeleid, wat er verwacht word voor de volgende sprint, en we hebben samen gekeken naar de feedback van de vorige sprint, en keken naar de ontvangen feedback.
+
+Tot slot heb ik dus de studenten begeleid mmet het forken van de nieuwe repository van de nieuwe leertaak en het overzetten van bestaande issues die ook van belang zijn voor de volgende sprint. Dit geldt ook voor het overzetten van de projectboard.
