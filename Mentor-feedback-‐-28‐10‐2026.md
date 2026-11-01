@@ -15,4 +15,4 @@ Ik heb mijn eigen gedrag als mentor op een lijn gezet. Daarbij heb ik dit ook ge
 
 ### Mijn reflectie op een lijn
 
-(foto van de reflectie)
+<img width="1036" height="624" alt="image" src="https://github.com/user-attachments/assets/caa4c82c-e367-4f12-946d-907d8c7e6a66" />
