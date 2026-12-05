@@ -15,3 +15,6 @@ Vandaag heb ik geholpen met het voorbereiden van een nieuwe [sprintplanning](htt
 Ik heb over 2 tafels begeleid, wat er verwacht word voor de volgende sprint, en we hebben samen gekeken naar de feedback van de vorige sprint, en keken naar de ontvangen feedback.
 
 Tot slot heb ik dus de studenten begeleid mmet het forken van de nieuwe repository van de nieuwe leertaak en het overzetten van bestaande issues die ook van belang zijn voor de volgende sprint. Dit geldt ook voor het overzetten van de projectboard.
+
+# 16-11-2026
+Vandaag heeft leerjaar 1 uitleg gekregen over Gestalt pricipes. Ze hebben uitleg gehad wat de verschillende principes zijn, en hebben hiervan voorbeelden gemaakt. Ik heb later deze voorbeelden bekeken en feedback gegeven hierop. Verder ben ik bezig geweest met vragen over de website die leerjaar 1 moet maken voor de opdrachtgever. Ik heb geholpen om deze proncipes toe te passen op hun website.
